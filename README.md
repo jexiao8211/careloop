@@ -10,6 +10,10 @@ Access, Equity & Experience*. Pitched live with a real phone-style demo call on 
 
 **[Watch the pitch and live demo (6 min, MP4)](https://github.com/jexiao8211/careloop/releases/download/hacktn-2026/careloop-pitch-hacktn-2026.mp4)**
 
+![Ava calling five patients at once: live call cards fill in, the worklist re-sorts, and Elena's page shows what Ava heard](docs/careloop-calls.gif)
+
+*Reset demo starts Ava's morning round (5x speed). Each card shows the call's step and a live recap, finished calls drop into Needs review or Stable, and the end opens Elena's page: the blood thinner she skipped over cost, and Ava's suggested next steps. The agent's words here are replayed from a recorded rehearsal call, because the hackathon's free cloud AI access has ended; the pitch video above shows the calls running live. All patients are synthetic.*
+
 ![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
 
 *The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
