@@ -8,7 +8,11 @@ and a suggested next step.
 Built in a weekend for **HackTN 2026** (Oracle × Hackathons International), prompt #2: *Health
 Access, Equity & Experience*. Pitched live with a real phone-style demo call on October 19, 2026.
 
+**[Watch the pitch and live demo (6 min, MP4)](https://github.com/jexiao8211/careloop/releases/download/hacktn-2026/careloop-pitch-hacktn-2026.mp4)**
 
+![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
+
+*The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
 
 ## The problem
 
