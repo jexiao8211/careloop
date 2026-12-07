@@ -8,20 +8,6 @@ and a suggested next step.
 Built in a weekend for **HackTN 2026** (Oracle × Hackathons International), prompt #2: *Health
 Access, Equity & Experience*. Pitched live with a real phone-style demo call on October 19, 2026.
 
-**Watch the pitch and live demo (6 min):**
-
-https://github.com/user-attachments/assets/9989caab-a25d-463d-a608-21a6271a580b
-
-*[Full-quality version (160 MB download)](https://github.com/jexiao8211/careloop/releases/download/hacktn-2026/careloop-pitch-hacktn-2026.mp4)*
-
-![Ava calling five patients at once: live call cards fill in, the worklist re-sorts, and Elena's page shows what Ava heard](docs/careloop-calls.gif)
-
-*Reset demo starts Ava's morning round (5x speed). Each card shows the call's step and a live recap, finished calls drop into Needs review or Stable, and the end opens Elena's page: the blood thinner she skipped over cost, and Ava's suggested next steps. The agent's words here are replayed from a recorded rehearsal call, because the hackathon's free cloud AI access has ended; the pitch video above shows the calls running live. All patients are synthetic.*
-
-![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
-
-*The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
-
 ## The problem
 
 When patients go home from the hospital, follow-up depends on how much time the care team has.
@@ -32,6 +18,12 @@ catch, like a doubled medicine or a skipped dressing change, turn into emergenci
 
 **How might we give every patient going home consistent, two-way follow-up by phone, without
 adding staff?**
+
+**Watch the pitch and live demo (6 min):**
+
+https://github.com/user-attachments/assets/9989caab-a25d-463d-a608-21a6271a580b
+
+*[Full-quality version (160 MB download)](https://github.com/jexiao8211/careloop/releases/download/hacktn-2026/careloop-pitch-hacktn-2026.mp4)*
 
 ## What we built
 
@@ -45,6 +37,14 @@ adding staff?**
   suggested next step), stable. A patient page with the recovery day, the 30-day call plan, and
   the quotes behind each flag.
 - **Data layer.** Patients, call results and flag-to-next-step rules behind a small REST API.
+
+![Ava calling five patients at once: live call cards fill in, the worklist re-sorts, and Elena's page shows what Ava heard](docs/careloop-calls.gif)
+
+*Reset demo starts Ava's morning round (5x speed). Each card shows the call's step and a live recap, finished calls drop into Needs review or Stable, and the end opens Elena's page: the blood thinner she skipped over cost, and Ava's suggested next steps. The agent's words here are replayed from a recorded rehearsal call, because the hackathon's free cloud AI access has ended; the pitch video above shows the calls running live. All patients are synthetic.*
+
+![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
+
+*The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
 
 ### How a call works
 
