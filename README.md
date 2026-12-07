@@ -38,14 +38,6 @@ https://github.com/user-attachments/assets/9989caab-a25d-463d-a608-21a6271a580b
   the quotes behind each flag.
 - **Data layer.** Patients, call results and flag-to-next-step rules behind a small REST API.
 
-![Ava calling five patients at once: live call cards fill in, the worklist re-sorts, and Elena's page shows what Ava heard](docs/careloop-calls.gif)
-
-*Reset demo starts Ava's morning round (5x speed). Each card shows the call's step and a live recap, finished calls drop into Needs review or Stable, and the end opens Elena's page: the blood thinner she skipped over cost, and Ava's suggested next steps. The agent's words here are replayed from a recorded rehearsal call, because the hackathon's free cloud AI access has ended; the pitch video above shows the calls running live. All patients are synthetic.*
-
-![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
-
-*The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
-
 ### How a call works
 
 ```mermaid
@@ -69,6 +61,16 @@ acetaminophen, hears about the $200 and flags it. Her row lands on the care team
 three flags and the next step already written.
 
 All patients in the demo are synthetic.
+
+## The app in action
+
+![Ava calling five patients at once: live call cards fill in, the worklist re-sorts, and Elena's page shows what Ava heard](docs/careloop-calls.gif)
+
+*Reset demo starts Ava's morning round (5x speed). Each card shows the call's step and a live recap, finished calls drop into Needs review or Stable, and the end opens Elena's page: the blood thinner she skipped over cost, and Ava's suggested next steps. The agent's words here are replayed from a recorded rehearsal call, because the hackathon's free cloud AI access has ended; the pitch video above shows the calls running live. All patients are synthetic.*
+
+![CareLoop care-team app: worklist, a patient page, and the agent page](docs/careloop-demo.gif)
+
+*The care-team app on synthetic patients: the worklist, a patient page with what the agent heard and its suggested next steps, and the agent page.*
 
 ## Responsible AI
 
